@@ -30,7 +30,6 @@ export default function ProductCard({
           }}
         />
 
-        {/* PRODUCT INFO */}
         <div style={{ marginTop: "10px" }}>
           <h3>{product.title}</h3>
 
